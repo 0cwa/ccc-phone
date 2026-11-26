@@ -1,0 +1,2 @@
+# Full offline data/schema validation and regression tests after installation.
+jsonschema==4.26.0

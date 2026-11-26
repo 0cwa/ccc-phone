@@ -1,0 +1,1456 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-26",
+  "sources": [
+    {
+      "id": "src-ebcd2b9b87a3",
+      "label": "S001",
+      "title": "39C3 telephony announcement",
+      "url": "https://events.ccc.de/en/2025/12/23/39c3-poc/",
+      "aliases": [
+        "SIP01",
+        "cell-s05",
+        "D34"
+      ],
+      "source_type": "primary",
+      "scope": "39C3",
+      "source_date": "2025-12-23",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-22442494eab7",
+      "label": "S002",
+      "title": "40C3 facilities",
+      "url": "https://events.ccc.de/congress/2026/infos/facilities/",
+      "aliases": [
+        "SIP02",
+        "cell-s04",
+        "D30"
+      ],
+      "source_type": "primary",
+      "scope": "40C3 planned",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-355935a2015f",
+      "label": "S003",
+      "title": "Event SIP configuration hints",
+      "url": "https://eventphone.de/doku/sip_configuration_hints",
+      "aliases": [
+        "SIP03"
+      ],
+      "source_type": "primary",
+      "scope": "temporary Eventphone events",
+      "source_date": "2026-11-07",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web",
+      "source_date_kind": "last_modified"
+    },
+    {
+      "id": "src-c4690999d39e",
+      "label": "S004",
+      "title": "SIP client compatibility index",
+      "url": "https://eventphone.de/doku/sip_compatibility_list",
+      "aliases": [
+        "SIP04"
+      ],
+      "source_type": "primary",
+      "scope": "operator compatibility guidance",
+      "source_date": "2026-11-07",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web",
+      "source_date_kind": "last_modified"
+    },
+    {
+      "id": "src-58ad47c1c9af",
+      "label": "S005",
+      "title": "Linphone AppImage on Linux",
+      "url": "https://eventphone.de/doku/sip_with_linphone_appimage_on_linux",
+      "aliases": [
+        "SIP05"
+      ],
+      "source_type": "primary",
+      "scope": "operator client recipe",
+      "source_date": "2024-12-28",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-740be037e381",
+      "label": "S006",
+      "title": "FRITZ!Box SIP configuration",
+      "url": "https://eventphone.de/doku/sip_on_fritzbox",
+      "aliases": [
+        "SIP06"
+      ],
+      "source_type": "primary",
+      "scope": "operator client recipe",
+      "source_date": "2025-11-04",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-03edd69c129c",
+      "label": "S007",
+      "title": "Android SIP guide",
+      "url": "https://eventphone.de/doku/sip_on_android",
+      "aliases": [
+        "SIP07"
+      ],
+      "source_type": "primary",
+      "scope": "operator client reports",
+      "source_date": "2024-10-04",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-d758e902496c",
+      "label": "S008",
+      "title": "iOS SIP guide",
+      "url": "https://eventphone.de/doku/sip_on_ios",
+      "aliases": [
+        "SIP08"
+      ],
+      "source_type": "primary",
+      "scope": "operator client reports",
+      "source_date": "2024-12-28",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-be6352831511",
+      "label": "S009",
+      "title": "Linphone Android recipe",
+      "url": "https://eventphone.de/doku/sip_with_linphone",
+      "aliases": [
+        "SIP09"
+      ],
+      "source_type": "primary",
+      "scope": "operator client recipe",
+      "source_date": "2024-12-24",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-a7e0b77fd725",
+      "label": "S010",
+      "title": "Sipdroid report",
+      "url": "https://eventphone.de/doku/sip_with_sipdroid",
+      "aliases": [
+        "SIP10"
+      ],
+      "source_type": "primary",
+      "scope": "operator client report",
+      "source_date": "2023-08-13",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-8259d90b0a4e",
+      "label": "S011",
+      "title": "Groundwire on iOS report",
+      "url": "https://eventphone.de/doku/sip_with_groundwire_on_ios_priced_at_9_99",
+      "aliases": [
+        "SIP11"
+      ],
+      "source_type": "primary",
+      "scope": "operator client report",
+      "source_date": "2024-12-28",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-5175f5da3d7e",
+      "label": "S012",
+      "title": "Nokia SIP guide",
+      "url": "https://eventphone.de/doku/sip_on_nokia_phones",
+      "aliases": [
+        "SIP12"
+      ],
+      "source_type": "primary",
+      "scope": "26C3 historical configuration",
+      "source_date": "2018-02-25",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-c8658333c1e2",
+      "label": "S013",
+      "title": "EPVPN switchover announcement",
+      "url": "https://eventphone.de/blog/2026/11/07/epvpn-ist-umgestellt/",
+      "aliases": [
+        "SIP13"
+      ],
+      "source_type": "primary",
+      "scope": "EPVPN since 2026-10-17",
+      "source_date": "2026-11-07",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-6e7c3d1f44a3",
+      "label": "S014",
+      "title": "Current EPVPN guide",
+      "url": "https://eventphone.de/doku/epvpn",
+      "aliases": [
+        "SIP14"
+      ],
+      "source_type": "primary",
+      "scope": "EPVPN after 2026-10-17",
+      "source_date": "2026-11-21",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web",
+      "source_date_kind": "last_modified"
+    },
+    {
+      "id": "src-e624e06998ea",
+      "label": "S015",
+      "title": "GURU3 repository",
+      "url": "https://github.com/eventphone/guru3",
+      "aliases": [
+        "SIP15"
+      ],
+      "source_type": "primary",
+      "scope": "public software reference",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-3bed3d53e44c",
+      "label": "S016",
+      "title": "MGR repository",
+      "url": "https://github.com/eventphone/mgr",
+      "aliases": [
+        "SIP16",
+        "D17"
+      ],
+      "source_type": "primary",
+      "scope": "public software reference",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-f85f6aa26cee",
+      "label": "S017",
+      "title": "YWSD routing engine",
+      "url": "https://github.com/eventphone/ywsd",
+      "aliases": [
+        "SIP17"
+      ],
+      "source_type": "primary",
+      "scope": "software architecture",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-1e4ab47e82a2",
+      "label": "S018",
+      "title": "Eventphone hotline example",
+      "url": "https://github.com/eventphone/hotline",
+      "aliases": [
+        "SIP18"
+      ],
+      "source_type": "primary",
+      "scope": "developer integration example",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-6b3ab57011f4",
+      "label": "S019",
+      "title": "python-yate library",
+      "url": "https://github.com/eventphone/python-yate",
+      "aliases": [
+        "SIP19"
+      ],
+      "source_type": "primary",
+      "scope": "developer integration library",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-ea87207aa10f",
+      "label": "S020",
+      "title": "LDAP phonebook",
+      "url": "https://eventphone.de/doku/ldap_phonebook",
+      "aliases": [
+        "SIP20"
+      ],
+      "source_type": "primary",
+      "scope": "public directory integration",
+      "source_date": "2026-11-14",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web",
+      "source_date_kind": "last_modified"
+    },
+    {
+      "id": "src-e0db3f422159",
+      "label": "S021",
+      "title": "CardDAV phonebook",
+      "url": "https://eventphone.de/doku/carddav_phonebook",
+      "aliases": [
+        "SIP21"
+      ],
+      "source_type": "primary",
+      "scope": "public directory integration",
+      "source_date": "2024-01-01",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-948851bb7367",
+      "label": "S022",
+      "title": "GURU3 LDAP server repository",
+      "url": "https://github.com/eventphone/guru3-ldap",
+      "aliases": [
+        "SIP22"
+      ],
+      "source_type": "primary",
+      "scope": "software component",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-2f7fbbb521ab",
+      "label": "S023",
+      "title": "GURU3 CardDAV server repository",
+      "url": "https://github.com/eventphone/guru3-carddav",
+      "aliases": [
+        "SIP23"
+      ],
+      "source_type": "primary",
+      "scope": "software component",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-f8e985e53a02",
+      "label": "S024",
+      "title": "Event number ranges",
+      "url": "https://eventphone.de/doku/number_ranges",
+      "aliases": [
+        "SIP24"
+      ],
+      "source_type": "primary",
+      "scope": "temporary-event numbering guide",
+      "source_date": "2023-08-29",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-a3b33d101174",
+      "label": "S025",
+      "title": "Call groups FAQ",
+      "url": "https://eventphone.de/doku/call_groups",
+      "aliases": [
+        "SIP25"
+      ],
+      "source_type": "primary",
+      "scope": "group setup guidance",
+      "source_date": "2018-12-28",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-42347985359a",
+      "label": "S026",
+      "title": "Special extensions",
+      "url": "https://eventphone.de/doku/special_extensions",
+      "aliases": [
+        "SIP26"
+      ],
+      "source_type": "primary",
+      "scope": "service directory snapshot",
+      "source_date": "2026-11-01",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web",
+      "source_date_kind": "last_modified"
+    },
+    {
+      "id": "src-57f6baa39845",
+      "label": "S027",
+      "title": "39C3 facilities ISDN/POTS interfaces",
+      "url": "https://events.ccc.de/congress/2025/infos/facilities.html",
+      "aliases": [
+        "SIP27",
+        "cell-s06"
+      ],
+      "source_type": "primary",
+      "scope": "39C3",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-a29fcaf5f57d",
+      "label": "S028",
+      "title": "ISDN and POTS at Congress and Camp talk",
+      "url": "https://media.ccc.de/v/39c3-isdn-pots-telephony-at-congress-and-camp",
+      "aliases": [
+        "SIP28"
+      ],
+      "source_type": "primary",
+      "scope": "39C3 / 38C3 / Camp2023",
+      "source_date": "2025-12-27",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-edf0f18b3bc0",
+      "label": "S029",
+      "title": "38C3 ISDN announcement",
+      "url": "https://eventphone.de/blog/2024/12/22/38c3-illegal-instructions-isdn-version/",
+      "aliases": [
+        "SIP29"
+      ],
+      "source_type": "primary",
+      "scope": "38C3",
+      "source_date": "2024-12-22",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-611ad75deedd",
+      "label": "S030",
+      "title": "40C3 network guidance",
+      "url": "https://events.ccc.de/congress/2026/infos/network/",
+      "aliases": [
+        "SIP30"
+      ],
+      "source_type": "primary",
+      "scope": "40C3 planned",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-ce2adf865bb2",
+      "label": "S031",
+      "title": "Eventphone wiki index and support policy",
+      "url": "https://eventphone.de/doku/",
+      "aliases": [
+        "SIP31"
+      ],
+      "source_type": "primary",
+      "scope": "current operator channels",
+      "source_date": "2026-11-07",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-1e68deed8003",
+      "label": "S032",
+      "title": "Eventphone presentation index",
+      "url": "https://eventphone.de/blog/vortrage-videos/",
+      "aliases": [
+        "SIP32"
+      ],
+      "source_type": "primary",
+      "scope": "research entry points",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-92b145aa6fd4",
+      "label": "S033",
+      "title": "Howto Eventphone talk",
+      "url": "https://media.ccc.de/v/eh21-56-howto-eventphone",
+      "aliases": [
+        "SIP33"
+      ],
+      "source_type": "primary",
+      "scope": "Easterhegg2024 technical talk",
+      "source_date": "2024-03-31",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-7bbaeae755f3",
+      "label": "S034",
+      "title": "New Eventphone system talk",
+      "url": "https://media.ccc.de/v/eh19-179-das-neue-eventphone-poc-telefonsystem",
+      "aliases": [
+        "SIP34"
+      ],
+      "source_type": "primary",
+      "scope": "2018 migration history",
+      "source_date": "2019-04-21",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-4c2f733ce0e3",
+      "label": "S035",
+      "title": "Permanent extension policy",
+      "url": "https://eventphone.de/blog/permanent-extension/",
+      "aliases": [
+        "SIP35"
+      ],
+      "source_type": "primary",
+      "scope": "extension reservation policy",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-3bb756f8f3e3",
+      "label": "S036",
+      "title": "CERTES historical service documentation",
+      "url": "https://eventphone.de/doku/cert_emergency_system",
+      "aliases": [
+        "SIP36"
+      ],
+      "source_type": "primary",
+      "scope": "historical application",
+      "source_date": "2018-02-25",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-cfd2e4d2bc18",
+      "label": "S037",
+      "title": "c3gsm operator home: Next Event 40C3",
+      "url": "https://c3gsm.de/",
+      "aliases": [
+        "cell-s01"
+      ],
+      "source_type": "operator",
+      "scope": "40C3 planned; retrieved 2026-11-26",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-ed96f9eb41bb",
+      "label": "S038",
+      "title": "c3gsm Chaos Communication Card",
+      "url": "https://c3gsm.de/sim/",
+      "aliases": [
+        "cell-s02"
+      ],
+      "source_type": "operator",
+      "scope": "Current general operator instructions; some labels inherited from 38C3",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-454ce3b3d24e",
+      "label": "S039",
+      "title": "c3gsm FAQ",
+      "url": "https://c3gsm.de/faq/",
+      "aliases": [
+        "cell-s03"
+      ],
+      "source_type": "operator",
+      "scope": "Current general operator instructions",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-6339702773a8",
+      "label": "S040",
+      "title": "38C3 facilities",
+      "url": "https://events.ccc.de/congress/2024/infos/facilities.html",
+      "aliases": [
+        "cell-s07"
+      ],
+      "source_type": "event-organizer",
+      "scope": "38C3",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-e5fd6ac0d389",
+      "label": "S041",
+      "title": "38C3 ISDN Version announcement",
+      "url": "https://events.ccc.de/en/2024/12/22/38c3-poc-isdn-version/",
+      "aliases": [
+        "cell-s08"
+      ],
+      "source_type": "event-organizer",
+      "scope": "38C3 announcement, 2024-12-22",
+      "source_date": "2024-12-22",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web",
+      "source_date_kind": "published"
+    },
+    {
+      "id": "src-c5576da3b684",
+      "label": "S042",
+      "title": "GSM Token",
+      "url": "https://eventphone.de/doku/gsm_token",
+      "aliases": [
+        "cell-s09"
+      ],
+      "source_type": "operator",
+      "scope": "Operator wiki; last modified 2018-12-05",
+      "source_date": "2018-12-05",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web",
+      "source_date_kind": "last_modified"
+    },
+    {
+      "id": "src-e4653ae33c05",
+      "label": "S043",
+      "title": "36C3 GSM wiki",
+      "url": "https://events.ccc.de/congress/2019/wiki/index.php/Static:GSM",
+      "aliases": [
+        "cell-s10"
+      ],
+      "source_type": "event-wiki",
+      "scope": "36C3 historical",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-e606de7a3db0",
+      "label": "S044",
+      "title": "36C3 C3GSM announcement",
+      "url": "https://events.ccc.de/en/2019/12/22/c3gsm-wants-you-to-test-yesterdays-future-today/",
+      "aliases": [
+        "cell-s11"
+      ],
+      "source_type": "event-organizer",
+      "scope": "36C3 announcement, 2019-12-22",
+      "source_date": "2019-12-22",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web",
+      "source_date_kind": "published"
+    },
+    {
+      "id": "src-95f4a0cea5a2",
+      "label": "S045",
+      "title": "35C3 GSM wiki",
+      "url": "https://events.ccc.de/congress/2018/wiki/index.php/Static:GSM",
+      "aliases": [
+        "cell-s12"
+      ],
+      "source_type": "event-wiki",
+      "scope": "35C3 historical",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-8d8c9ee0a9c8",
+      "label": "S046",
+      "title": "Camp 2023 facilities",
+      "url": "https://events.ccc.de/camp/2023/infos/facilities.html",
+      "aliases": [
+        "cell-s13"
+      ],
+      "source_type": "event-organizer",
+      "scope": "Camp 2023 planning",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-086b35fb589b",
+      "label": "S047",
+      "title": "37C3 facilities",
+      "url": "https://events.ccc.de/congress/2023/infos/facilities.html",
+      "aliases": [
+        "cell-s14"
+      ],
+      "source_type": "event-organizer",
+      "scope": "37C3",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-50b0084c8617",
+      "label": "S048",
+      "title": "OpenMobileNetworkToolkit",
+      "url": "https://github.com/omnt/OpenMobileNetworkToolkit",
+      "aliases": [
+        "cell-s15"
+      ],
+      "source_type": "project-repository",
+      "scope": "General project capabilities",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-e42e824deeb1",
+      "label": "S049",
+      "title": "OpenMobileNetworkToolkit releases",
+      "url": "https://github.com/omnt/OpenMobileNetworkToolkit/releases",
+      "aliases": [
+        "cell-s16"
+      ],
+      "source_type": "project-repository",
+      "scope": "38C3 historical release plus project release list",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-c4ba5e8402f2",
+      "label": "S050",
+      "title": "Android Carrier configuration",
+      "url": "https://source.android.com/docs/core/connect/carrier",
+      "aliases": [
+        "cell-s17"
+      ],
+      "source_type": "platform-documentation",
+      "scope": "General AOSP platform reference",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-b83811350660",
+      "label": "S051",
+      "title": "Android UICC carrier privileges",
+      "url": "https://source.android.com/docs/core/connect/uicc",
+      "aliases": [
+        "cell-s18"
+      ],
+      "source_type": "platform-documentation",
+      "scope": "General AOSP platform reference",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-e076af88b77b",
+      "label": "S052",
+      "title": "Android Implement IMS",
+      "url": "https://source.android.com/docs/core/connect/ims",
+      "aliases": [
+        "cell-s19"
+      ],
+      "source_type": "platform-documentation",
+      "scope": "General AOSP platform reference",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-9f5fc8c2361f",
+      "label": "S053",
+      "title": "Apple private 5G/LTE network support",
+      "url": "https://support.apple.com/guide/deployment/support-for-private-5g-and-lte-networks-depac6747317/web",
+      "aliases": [
+        "cell-s20"
+      ],
+      "source_type": "vendor-documentation",
+      "scope": "General Apple device deployment reference",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-ef2f7bf8bdfa",
+      "label": "S054",
+      "title": "Osmocom pySim manual",
+      "url": "https://downloads.osmocom.org/docs/pysim/master/html/",
+      "aliases": [
+        "cell-s21"
+      ],
+      "source_type": "project-documentation",
+      "scope": "General project reference",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-a227603e8f03",
+      "label": "S055",
+      "title": "pySim guide: enabling 5G SUCI",
+      "url": "https://downloads.osmocom.org/docs/pysim/master/html/suci-tutorial.html",
+      "aliases": [
+        "cell-s22"
+      ],
+      "source_type": "project-documentation",
+      "scope": "General interoperability example",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-3ced07192beb",
+      "label": "S056",
+      "title": "OsmoMSC official repository",
+      "url": "https://github.com/osmocom/osmo-msc",
+      "aliases": [
+        "cell-s23"
+      ],
+      "source_type": "project-repository",
+      "scope": "General project architecture",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-32e09cd6f3d6",
+      "label": "S057",
+      "title": "OsmoMSC user manual",
+      "url": "https://downloads.osmocom.org/docs/latest/osmomsc-usermanual.pdf",
+      "aliases": [
+        "cell-s24"
+      ],
+      "source_type": "project-documentation",
+      "scope": "General manual; retrieved draft 1.16.0-21-g85179 dated 2026-11-09",
+      "source_date": "2026-11-09",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web",
+      "source_date_kind": "manual_build"
+    },
+    {
+      "id": "src-fbb4f1911d61",
+      "label": "S058",
+      "title": "How CCC Camp 2019 LTE works",
+      "url": "https://people.osmocom.org/laforge/slides/cccamp2019-how_the_camp_lte_works.pdf",
+      "aliases": [
+        "cell-s25"
+      ],
+      "source_type": "operator-presentation",
+      "scope": "Camp 2019 historical operator presentation",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-338421370d8f",
+      "label": "S059",
+      "title": "Demystifying eSIM Technology",
+      "url": "https://media.ccc.de/v/camp2023-57190-demystifying_esim_technology",
+      "aliases": [
+        "cell-s26"
+      ],
+      "source_type": "author-talk",
+      "scope": "Camp 2023 teaching talk",
+      "source_date": "2023-08-15",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web",
+      "source_date_kind": "talk_date"
+    },
+    {
+      "id": "src-9b110d2d3730",
+      "label": "S060",
+      "title": "39C3 SoS Stage H schedule",
+      "url": "https://events.ccc.de/congress/2025/hub/en/room/detail/sos-stage-h/",
+      "aliases": [
+        "cell-s27"
+      ],
+      "source_type": "event-organizer",
+      "scope": "39C3",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-1ac99cf36f84",
+      "label": "S061",
+      "title": "Open5GS features",
+      "url": "https://open5gs.org/open5gs/features/",
+      "aliases": [
+        "cell-s28"
+      ],
+      "source_type": "project-documentation",
+      "scope": "General project capability",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-2fb039f345c3",
+      "label": "S062",
+      "title": "Open5GS quickstart",
+      "url": "https://open5gs.org/open5gs/docs/guide/01-quickstart/",
+      "aliases": [
+        "cell-s29"
+      ],
+      "source_type": "project-documentation",
+      "scope": "General lab guide",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-7d2d34b1642c",
+      "label": "S063",
+      "title": "DECT Phone Compatibility List (since 2018)",
+      "url": "https://eventphone.de/doku/dect_phone_compatibility_list",
+      "aliases": [
+        "D01"
+      ],
+      "source_type": "operator_hosted_community_wiki",
+      "scope": "EVENTPHONE post-2018 system; community observations, not event-specific unless entry says so",
+      "source_date": "2026-11-08",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web",
+      "source_date_kind": "last_modified"
+    },
+    {
+      "id": "src-d7f190f7a624",
+      "label": "S064",
+      "title": "The new DECT Registration",
+      "url": "https://eventphone.de/blog/2018/08/30/the-new-dect-registration/",
+      "aliases": [
+        "D02"
+      ],
+      "source_type": "operator_documentation",
+      "scope": "Introduced 2018; still linked by current operator wiki; article updated 2025-12-02",
+      "source_date": "2025-12-02",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-fa1964b082d0",
+      "label": "S065",
+      "title": "EPDDI",
+      "url": "https://eventphone.de/doku/en:epddi",
+      "aliases": [
+        "D03"
+      ],
+      "source_type": "operator_documentation",
+      "scope": "Current operator documentation, 2026-11-09; event availability must be checked",
+      "source_date": "2026-11-09",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-1bf68c1fbd9b",
+      "label": "S066",
+      "title": "Integrate EPDDI router & RFP into the Eventphone network",
+      "url": "https://eventphone.de/doku/en:epddi-doku",
+      "aliases": [
+        "D04"
+      ],
+      "source_type": "operator_documentation",
+      "scope": "Published operator commissioning procedure; English last updated 2024-10-15",
+      "source_date": "2024-10-15",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-7e3f44b0edd8",
+      "label": "S067",
+      "title": "EPDDI Router & RFP in das Eventphone Netz integrieren",
+      "url": "https://eventphone.de/doku/epddi-doku",
+      "aliases": [
+        "D05"
+      ],
+      "source_type": "operator_documentation",
+      "scope": "Operator commissioning procedure; German updated 2025-09-13",
+      "source_date": "2025-09-13",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-f64b9c11f6b3",
+      "label": "S068",
+      "title": "Mitel 3rd generation RFP documentation",
+      "url": "https://eventphone.de/doku/rfp3g",
+      "aliases": [
+        "D06"
+      ],
+      "source_type": "operator_hosted_community_wiki",
+      "scope": "Operator hardware notes; updated 2026-11-07",
+      "source_date": "2026-11-07",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-ac3c103941a7",
+      "label": "S069",
+      "title": "RFP4G LED states and reset",
+      "url": "https://eventphone.de/doku/rfp4g",
+      "aliases": [
+        "D07"
+      ],
+      "source_type": "operator_hosted_community_wiki",
+      "scope": "Operator hardware notes; updated 2023-08-14",
+      "source_date": "2023-08-14",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-620bd12f547a",
+      "label": "S070",
+      "title": "Neues vom Fritz!Fon aus der DECT-Werkstatt",
+      "url": "https://eventphone.de/blog/2018/12/20/neues-vom-fritzfon-aus-der-dect-werkstatt/",
+      "aliases": [
+        "D08"
+      ],
+      "source_type": "operator_incident_research",
+      "scope": "Historical operator investigation, 2018/2019; not a current model-wide ban",
+      "source_date": "2019-10-23",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-90c73d1d68af",
+      "label": "S071",
+      "title": "DECT settings on Fritz!Fon",
+      "url": "https://eventphone.de/doku/dect_on_fritzfon",
+      "aliases": [
+        "D09"
+      ],
+      "source_type": "operator_hosted_community_wiki",
+      "scope": "Operator notes for some AVM devices, especially Mx series",
+      "source_date": "2023-08-13",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-ae97962409a7",
+      "label": "S072",
+      "title": "Easterhegg 2019 DECT metadata experiment",
+      "url": "https://eventphone.de/blog/2019/04/04/caution-on-easterhegg-2019-were-going-to-collect-metadata-of-all-dect-devices/",
+      "aliases": [
+        "D10"
+      ],
+      "source_type": "operator_research_announcement",
+      "scope": "Easterhegg 2019 only; historical research announcement, not current Congress logging policy",
+      "source_date": "2019-04-19",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-2352c2e87fb8",
+      "label": "S073",
+      "title": "#mifail oder: Mit Gigaset wäre das nicht passiert!",
+      "url": "https://media.ccc.de/v/36c3-10576-mifail_oder_mit_gigaset_ware_das_nicht_passiert",
+      "aliases": [
+        "D11"
+      ],
+      "source_type": "operator_conference_talk",
+      "scope": "36C3 talk, 2019-12-29",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-55c6a6873b14",
+      "label": "S074",
+      "title": "eventphone/rfpproxy",
+      "url": "https://github.com/eventphone/rfpproxy",
+      "aliases": [
+        "D12"
+      ],
+      "source_type": "operator_source_repository",
+      "scope": "Public project README; used in historical production; exact current event commit not established",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-bb58c13b1d78",
+      "label": "S075",
+      "title": "rfpproxy CompressIPUI README",
+      "url": "https://github.com/eventphone/rfpproxy/blob/master/CompressIPUI/README.md",
+      "aliases": [
+        "D13"
+      ],
+      "source_type": "operator_source_repository",
+      "scope": "Repository observation fetched 2026-11-26, default branch; current deployment unknown",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "github_fetch_file",
+      "blob_sha": "07db9fd189859258fc275b5a2c416e044b95516b"
+    },
+    {
+      "id": "src-9a5e38c26c70",
+      "label": "S076",
+      "title": "rfpproxy AVM signaling handler",
+      "url": "https://github.com/eventphone/rfpproxy/blob/master/AVM/Program.cs",
+      "aliases": [
+        "D14"
+      ],
+      "source_type": "operator_source_repository",
+      "scope": "Repository observation fetched 2026-11-26, default branch; current deployment unknown",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "github_fetch_file",
+      "blob_sha": "e8dd6377e7969f4ef2cc984ab123db216e0c8e1c"
+    },
+    {
+      "id": "src-c515403d432d",
+      "label": "S077",
+      "title": "eventphone/mitel-api",
+      "url": "https://github.com/eventphone/mitel-api",
+      "aliases": [
+        "D15"
+      ],
+      "source_type": "operator_source_repository",
+      "scope": "Public implementation; deployed release unknown",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-a8023a062d39",
+      "label": "S078",
+      "title": "eventphone/python-mitel",
+      "url": "https://github.com/eventphone/python-mitel",
+      "aliases": [
+        "D16"
+      ],
+      "source_type": "operator_source_repository",
+      "scope": "Legacy library; explicitly superseded",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-3afa88531c1b",
+      "label": "S079",
+      "title": "Mitel SIP-DECT documentation center",
+      "url": "https://www.mitel.com/document-center/devices-and-accessories/wireless-solutions-and-handsets/sip-dect-multi-cellular-solution/sip-dect",
+      "aliases": [
+        "D18"
+      ],
+      "source_type": "vendor_documentation",
+      "scope": "Vendor products/documentation; not proof of Congress deployment",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-d38cf74e3592",
+      "label": "S080",
+      "title": "Mitel SIP-DECT 8.0 SP2 OM System Manual",
+      "url": "https://www.mitel.com/sites/default/files/s3_imports/Devices%20and%20Accessories/Wireless%20Solutions%20and%20Handsets/SIP-DECT%20Multi-Cellular%20Solution/SIP-DECT/8.0SP2/en/SIP_DECT_OM_System_Manual_EN_8.0_SP2.pdf",
+      "aliases": [
+        "D19"
+      ],
+      "source_type": "vendor_documentation",
+      "scope": "Vendor release 8.0 SP2 capabilities; older than currently documented EVENTPHONE >8.1",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-99ad01b4c58d",
+      "label": "S081",
+      "title": "Mitel SIP-DECT 10.1 Security Guidelines",
+      "url": "https://www.mitel.com/sites/default/files/s3_imports/Devices%20and%20Accessories/Wireless%20Solutions%20and%20Handsets/SIP-DECT%20Multi-Cellular%20Solution/SIP-DECT/10.1/en/SIP-DECT%20Security%20Guidelines%20Release%2010.1%20Version%201.pdf",
+      "aliases": [
+        "D20"
+      ],
+      "source_type": "vendor_documentation",
+      "scope": "Vendor release 10.1, December 2025; not known Congress settings",
+      "source_date": "2025-12",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-e42c71a39df1",
+      "label": "S082",
+      "title": "Wireshark Aastra/Mitel DECT-over-Ethernet filter reference",
+      "url": "https://www.wireshark.org/docs/dfref/d/dect_mitel_eth.html",
+      "aliases": [
+        "D21"
+      ],
+      "source_type": "project_documentation",
+      "scope": "Current upstream tool capability; not proof of any particular capture workflow",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-a5b21f2bc499",
+      "label": "S083",
+      "title": "Wireshark Mitel RFP/OMM TCP filter reference",
+      "url": "https://www.wireshark.org/docs/dfref/d/dect_mitel_rfp.html",
+      "aliases": [
+        "D22"
+      ],
+      "source_type": "project_documentation",
+      "scope": "Current upstream tool capability",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-6ebd0f52daaf",
+      "label": "S084",
+      "title": "Wireshark DECT DLC filter reference",
+      "url": "https://www.wireshark.org/docs/dfref/d/dect_dlc.html",
+      "aliases": [
+        "D23"
+      ],
+      "source_type": "project_documentation",
+      "scope": "Current upstream tool capability",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-5d08bb73bf51",
+      "label": "S085",
+      "title": "Wireshark DECT NWK filter reference",
+      "url": "https://www.wireshark.org/docs/dfref/d/dect_nwk.html",
+      "aliases": [
+        "D24"
+      ],
+      "source_type": "project_documentation",
+      "scope": "Current upstream tool capability",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-45d839ba4655",
+      "label": "S086",
+      "title": "ETSI EN 300 444 V2.5.1 GAP",
+      "url": "https://www.etsi.org/deliver/etsi_en/300400_300499/300444/02.05.01_60/en_300444v020501p.pdf",
+      "aliases": [
+        "D25"
+      ],
+      "source_type": "standards_body_document",
+      "scope": "Standard version 2017-10; normative protocol reference, not deployment",
+      "source_date": "2017-10",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-6aa16105cd6b",
+      "label": "S087",
+      "title": "ETSI EN 300 175-6 V2.3.1 identities and addressing",
+      "url": "https://www.etsi.org/deliver/etsi_en/300100_300199/30017506/02.03.01_60/en_30017506v020301p.pdf",
+      "aliases": [
+        "D26"
+      ],
+      "source_type": "standards_body_document",
+      "scope": "Standard version 2010-06; historical but useful identity reference",
+      "source_date": "2010-06",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-33a2a9ad40e0",
+      "label": "S088",
+      "title": "ETSI TS 102 527-1 V1.4.1 wideband speech",
+      "url": "https://www.etsi.org/deliver/etsi_ts/102500_102599/10252701/01.04.01_60/ts_10252701v010401p.pdf",
+      "aliases": [
+        "D27"
+      ],
+      "source_type": "standards_body_document",
+      "scope": "Standard version 2014-04; not deployment",
+      "source_date": "2014-04",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-4fce50177ea9",
+      "label": "S089",
+      "title": "ETSI TR 101 159 V1.2.1 spectrum allocation",
+      "url": "https://www.etsi.org/deliver/etsi_TR/101100_101199/101159/01.02.01_60/tr_101159v010201p.pdf",
+      "aliases": [
+        "D28"
+      ],
+      "source_type": "standards_body_document",
+      "scope": "Historical standards reference for classic DECT carriers",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-399014e41b7b",
+      "label": "S090",
+      "title": "Panasonic KX-TGU430/432/433 specifications",
+      "url": "https://help.na.panasonic.com/answers/features-and-specifications-telephone-cordless-models-kx-tgu430-kx-tgu432-kx-tgu433/",
+      "aliases": [
+        "D29"
+      ],
+      "source_type": "vendor_documentation",
+      "scope": "North American product specifications; not evidence of Congress deployment or a Congress compatibility test",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-43c3a928132b",
+      "label": "S091",
+      "title": "Alcatel handset configuration",
+      "url": "https://eventphone.de/doku/alcatel_handset_configuration",
+      "aliases": [
+        "D31"
+      ],
+      "source_type": "operator_hosted_community_wiki",
+      "scope": "Historical instructions last updated 2018-03-01, before new-system rollout",
+      "source_date": "2018-03-01",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-af625885139a",
+      "label": "S092",
+      "title": "Special handset menus",
+      "url": "https://eventphone.de/doku/special_phone_menus_-_how_to_get_there",
+      "aliases": [
+        "D32"
+      ],
+      "source_type": "operator_hosted_community_wiki",
+      "scope": "Community diagnostic-menu documentation, updated 2026-01-18",
+      "source_date": "2026-01-18",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-d3b8ca23e28c",
+      "label": "S093",
+      "title": "DECT compatibility archive (2001–2017)",
+      "url": "https://eventphone.de/doku/dect_phone_compatibility_list-old",
+      "aliases": [
+        "D33"
+      ],
+      "source_type": "operator_hosted_community_wiki",
+      "scope": "Historical pre-2018 system only",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-4468e9c6c4ad",
+      "label": "S094",
+      "title": "ETSI EN 300 175-2 V2.9.1 physical layer",
+      "url": "https://www.etsi.org/deliver/etsi_en/300100_300199/30017502/02.09.01_60/en_30017502v020901p.pdf",
+      "aliases": [
+        "D35"
+      ],
+      "source_type": "standards_body_document",
+      "scope": "Standard version 2022-03; regional PHY variants, not a deployment",
+      "source_date": "2022-03",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-8275cf0fb170",
+      "label": "S095",
+      "title": "Bundesnetzagentur general DECT frequency assignment 102/2024",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Allgemeinzuteilungen/_DL/MobilfunkDectWlanCBFunk/vfg102_2024.pdf?__blob=publicationFile&v=3",
+      "aliases": [
+        "D36"
+      ],
+      "source_type": "regulator_documentation",
+      "scope": "German spectrum allocation, linked in current official list on 2026-11-26",
+      "source_date": "2024",
+      "retrieved_at": "2026-11-26",
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-00cb2bc15e54",
+      "label": "S096",
+      "title": "40C3 dates and venue",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "scope": "40C3 published plan",
+      "source_type": "primary_documentation",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "aliases": [
+        "ROOT40"
+      ],
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-87777626b05e",
+      "label": "S097",
+      "title": "GURU3 core messaging implementation",
+      "url": "https://github.com/eventphone/guru3/blob/master/core/messaging.py",
+      "scope": "Public code snapshot; deployed revision unknown",
+      "source_type": "operator_source_repository",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "aliases": [
+        "WIRE"
+      ],
+      "access_method": "github_fetch_file",
+      "blob_sha": "e94694eed850dbe42c3845b554aadb2a75c0aa03"
+    },
+    {
+      "id": "src-b212a3a9e95b",
+      "label": "S098",
+      "title": "RFC 3261 SIP",
+      "url": "https://www.rfc-editor.org/rfc/rfc3261",
+      "scope": "Protocol reference, with later updates; not event configuration",
+      "source_type": "standards_document",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "aliases": [
+        "RFC3261"
+      ],
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-8b895c68d41d",
+      "label": "S099",
+      "title": "RFC 3264 SDP offer and answer",
+      "url": "https://www.rfc-editor.org/rfc/rfc3264",
+      "scope": "Protocol reference; not event configuration",
+      "source_type": "standards_document",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "aliases": [
+        "RFC3264"
+      ],
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-4a34543d0202",
+      "label": "S100",
+      "title": "RFC 4733 RTP telephony events",
+      "url": "https://www.rfc-editor.org/rfc/rfc4733",
+      "scope": "Protocol reference; not event DTMF policy",
+      "source_type": "standards_document",
+      "source_date": null,
+      "retrieved_at": "2026-11-26",
+      "aliases": [
+        "RFC4733"
+      ],
+      "access_method": "public_web"
+    },
+    {
+      "id": "src-bfcdcefec8f3",
+      "label": "S101",
+      "title": "39C3 infrastructure review",
+      "url": "https://media.ccc.de/v/39c3-infrastructure-review",
+      "scope": "39C3 retrospective; landing-page description only",
+      "source_type": "operator_conference_talk",
+      "source_date": "2025-12-30",
+      "retrieved_at": "2026-11-26",
+      "aliases": [
+        "VIDEO39"
+      ],
+      "access_method": "public_web",
+      "content_reviewed": "landing page, not video"
+    },
+    {
+      "id": "src-43ef979bfd67",
+      "label": "S102",
+      "title": "38C3 infrastructure review",
+      "url": "https://media.ccc.de/v/38c3-infrastructure-review",
+      "scope": "38C3 retrospective; landing-page description only",
+      "source_type": "operator_conference_talk",
+      "source_date": "2024-12-30",
+      "retrieved_at": "2026-11-26",
+      "aliases": [
+        "VIDEO38"
+      ],
+      "access_method": "public_web",
+      "content_reviewed": "landing page, not video"
+    }
+  ]
+}

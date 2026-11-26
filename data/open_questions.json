@@ -1,0 +1,109 @@
+{
+  "as_of": "2026-11-26",
+  "questions": [
+    {
+      "id": "gap-01",
+      "owner_role": "c3gsm",
+      "question": "What actually runs at 40C3: RATs, bands, PLMN per RAT, SA/NSA mode, voice and SMS availability?",
+      "source_ids": [
+        "src-cfd2e4d2bc18",
+        "src-22442494eab7"
+      ]
+    },
+    {
+      "id": "gap-02",
+      "owner_role": "c3gsm",
+      "question": "Which EPC/5GC/IMS and RAN components, software versions, IMS APN/DNN, P-CSCF discovery and subscriber provisioning are used?",
+      "source_ids": [
+        "src-cfd2e4d2bc18"
+      ]
+    },
+    {
+      "id": "gap-03",
+      "owner_role": "c3gsm",
+      "question": "Which phone SKU/OS/modem/SIM combinations pass VoLTE or VoNR, including incoming calls and fallback?",
+      "source_ids": [
+        "src-cfd2e4d2bc18",
+        "src-e076af88b77b"
+      ]
+    },
+    {
+      "id": "gap-04",
+      "owner_role": "c3gsm",
+      "question": "Which SIM generations caused the 39C3 iPhone problem, what was the root cause, and which update fixes it?",
+      "source_ids": [
+        "src-ebcd2b9b87a3"
+      ]
+    },
+    {
+      "id": "gap-05",
+      "owner_role": "POC",
+      "question": "Which OMM/RFP versions, rfpproxy commit and model-specific handlers are active in the target deployment?",
+      "source_ids": [
+        "src-fa1964b082d0",
+        "src-55c6a6873b14"
+      ]
+    },
+    {
+      "id": "gap-06",
+      "owner_role": "POC",
+      "question": "What are the current event SIP transports, realm, codecs, packetization, media ranges, TLS/SRTP policy and authentication settings?",
+      "source_ids": [
+        "src-355935a2015f"
+      ]
+    },
+    {
+      "id": "gap-07",
+      "owner_role": "POC",
+      "question": "What are Premium SIP eligibility and outbound dialing rules for the target event?",
+      "source_ids": [
+        "src-ebcd2b9b87a3"
+      ]
+    },
+    {
+      "id": "gap-08",
+      "owner_role": "POC",
+      "question": "Can a test extension or lab cluster vary ciphering, authentication order, codec policy or proxy handler without changing other attendees?",
+      "source_ids": [
+        "src-99ad01b4c58d",
+        "src-55c6a6873b14"
+      ]
+    },
+    {
+      "id": "gap-09",
+      "owner_role": "POC",
+      "question": "Which supported trace procedure and sanitized example PCAPs can interoperability contributors use?",
+      "source_ids": [
+        "src-ae97962409a7",
+        "src-e42c71a39df1",
+        "src-a5b21f2bc499"
+      ]
+    },
+    {
+      "id": "gap-10",
+      "owner_role": "c3isdn",
+      "question": "Will 40C3 have the legacy network, and which physical interfaces, PoPs, port numbers and power/signaling options will be available?",
+      "source_ids": [
+        "src-57f6baa39845"
+      ]
+    },
+    {
+      "id": "gap-11",
+      "owner_role": "POC",
+      "question": "Is an operator-supported DECT lab available between events, and what RouterOS/provisioning requirements apply now?",
+      "source_ids": [
+        "src-1bf68c1fbd9b",
+        "src-6e7c3d1f44a3"
+      ]
+    },
+    {
+      "id": "gap-12",
+      "owner_role": "Maintainers",
+      "question": "Which contribution target is preferred: documentation, test captures, Wireshark fields, handset firmware report or a scoped proxy patch?",
+      "source_ids": [
+        "src-e624e06998ea",
+        "src-55c6a6873b14"
+      ]
+    }
+  ]
+}

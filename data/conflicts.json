@@ -1,0 +1,113 @@
+{
+  "as_of": "2026-11-26",
+  "conflicts": [
+    {
+      "id": "conflict-01",
+      "topic": "EPVPN hosts/features",
+      "older": "Search cache and 2023 event SIP page describe old EPVPN/hg IPv4-only/hg64 dual stack and missing groups.",
+      "newer": "2026-11-07 announcement and live EPVPN docs describe migrated system/hg dual stack/hg4 and event-style groups.",
+      "resolution": "Use live new docs for EPVPN, retain old as historical.",
+      "source_ids": [
+        "src-355935a2015f",
+        "src-c8658333c1e2",
+        "src-6e7c3d1f44a3"
+      ]
+    },
+    {
+      "id": "conflict-02",
+      "topic": "SIP PSTN outbound",
+      "resolution": "Store outbound policy by extension class and event; not a contradiction once scoped.",
+      "source_ids": [
+        "src-ebcd2b9b87a3",
+        "src-355935a2015f"
+      ],
+      "statement_a": "Generic SIP guide says no dialout.",
+      "statement_b": "39C3 article distinguishes ordinary SIP from Premium SIP."
+    },
+    {
+      "id": "conflict-03",
+      "topic": "Service online status",
+      "resolution": "Different runtime/event scopes; never treat static status table as permanent service support.",
+      "source_ids": [
+        "src-ebcd2b9b87a3",
+        "src-42347985359a"
+      ],
+      "statement_a": "2026-11 service table lists ERNA offline.",
+      "statement_b": "39C3 event guide recommends ERNA."
+    },
+    {
+      "id": "conflict-04",
+      "topic": "Event number lengths",
+      "resolution": "Represent number as string with scope and service type, avoid fixed-four-digit schema.",
+      "source_ids": [
+        "src-f8e985e53a02",
+        "src-57f6baa39845",
+        "src-22442494eab7"
+      ],
+      "statement_a": "Generic allocations are four-digit ranges.",
+      "statement_b": "39C3 ISDN subscribers use 91xxx, service numbers can be three/four digits or leading zero."
+    },
+    {
+      "id": "conflict-dect-spectrum",
+      "topic": "DECT regional band explanation",
+      "facilities_statement": "Facilities text says US DECT operates at 2.4 GHz.",
+      "standards_and_vendor_statement": "Common North American DECT 6.0 specifications give 1920–1930 MHz; European baseline is 1880–1900 MHz. ETSI also specifies optional US ISM-band variants.",
+      "resolution": "Keep the EU-band compatibility requirement. The blanket 2.4 GHz explanation is inaccurate for common North American DECT 6.0, but DECT can also have optional ISM variants.",
+      "source_ids": [
+        "src-22442494eab7",
+        "src-4fce50177ea9",
+        "src-399014e41b7b",
+        "src-4468e9c6c4ad",
+        "src-8275cf0fb170"
+      ]
+    },
+    {
+      "id": "conflict-40-gsm850",
+      "topic": "40C3 GSM 850 MHz",
+      "facilities_statement": "Work-in-progress facilities lists GSM 850 and 1800 MHz.",
+      "operator_statement": "Current c3gsm next-event plan explicitly lists GSM 1800 MHz only.",
+      "resolution": "Treat 1800 MHz as the common published plan; require operator confirmation for 850 MHz. Publication/update chronology is not established.",
+      "source_ids": [
+        "src-22442494eab7",
+        "src-cfd2e4d2bc18"
+      ]
+    },
+    {
+      "id": "conflict-voice-timeline",
+      "topic": "Cellular voice across Congress editions",
+      "older": "39C3 announcement restricts native cellular voice to 2G.",
+      "newer": "40C3 operator plan includes experimental VoLTE and VoNR.",
+      "resolution": "Different events and evidence status; retain both without promoting a plan to deployed service.",
+      "source_ids": [
+        "src-ebcd2b9b87a3",
+        "src-cfd2e4d2bc18"
+      ]
+    },
+    {
+      "id": "conflict-wireshark-history",
+      "topic": "DECT dissector request",
+      "older": "Historical talk and rfpproxy README request Wireshark dissector work.",
+      "newer": "The dect_mitel_eth, dect_mitel_rfp, dect_dlc and dect_nwk references list support from Wireshark 4.2.0.",
+      "resolution": "Assess missing coverage before proposing a new dissector.",
+      "source_ids": [
+        "src-2352c2e87fb8",
+        "src-55c6a6873b14",
+        "src-e42c71a39df1",
+        "src-a5b21f2bc499",
+        "src-6ebd0f52daaf",
+        "src-5d08bb73bf51"
+      ]
+    },
+    {
+      "id": "conflict-motorola-workaround",
+      "topic": "Motorola S120x table versus workaround code",
+      "resolution": "Keep source outcomes and code capability separately. Current success requires a specified test configuration.",
+      "source_ids": [
+        "src-7d2d34b1642c",
+        "src-bb58c13b1d78"
+      ],
+      "statement_a": "Compatibility table records failure for S120x.",
+      "statement_b": "Repository documents an IPUI workaround with limitations."
+    }
+  ]
+}

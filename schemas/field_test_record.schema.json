@@ -1,0 +1,2035 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CCC telephony field test record",
+  "description": "Template and sanitized observation schema. Null means unknown or not recorded. Empty arrays mean no entries recorded, not absence of capability. All template feature outcomes are not_tested.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0.0",
+          "default": "1.0.0"
+        },
+        "record_kind": {
+          "type": "string",
+          "enum": [
+            "template",
+            "test_record"
+          ],
+          "default": "template"
+        },
+        "record_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "record_state": {
+          "type": "string",
+          "enum": [
+            "not_tested",
+            "in_progress",
+            "completed",
+            "blocked"
+          ],
+          "default": "not_tested"
+        },
+        "created_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "test_started_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "test_ended_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "recorded_by_role": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "sharing_policy": {
+          "type": "string",
+          "const": "Sanitized evidence only; no subscriber secrets or private device identifiers.",
+          "default": "Sanitized evidence only; no subscriber secrets or private device identifiers."
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_kind",
+        "record_id",
+        "record_state",
+        "created_at",
+        "test_started_at",
+        "test_ended_at",
+        "recorded_by_role",
+        "sharing_policy"
+      ]
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "event_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "event_start_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "event_end_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "venue_zone_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "deployment_profile_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "operator_service_status": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "planned",
+            "operator_confirmed_available",
+            "operator_confirmed_unavailable",
+            "partially_available"
+          ]
+        },
+        "status_source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "event_id",
+        "event_name",
+        "event_start_date",
+        "event_end_date",
+        "venue_zone_ref",
+        "deployment_profile_ref",
+        "operator_service_status",
+        "status_source_refs"
+      ]
+    },
+    "coordination": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "not_requested",
+            "requested",
+            "agreed",
+            "declined",
+            "not_required_for_document_review"
+          ],
+          "default": "not_requested"
+        },
+        "operator_team_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "device_owner_consent_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "agreed_scope_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "test_window_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "test_endpoint_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Use opaque references to agreed test endpoints, not private phone numbers or subscriber identifiers."
+        },
+        "control_device_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "control_sim_profile_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "restoration_plan_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status",
+        "operator_team_ref",
+        "device_owner_consent_ref",
+        "agreed_scope_ref",
+        "test_window_ref",
+        "test_endpoint_refs",
+        "control_device_ref",
+        "control_sim_profile_ref",
+        "restoration_plan_ref"
+      ]
+    },
+    "device": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "manufacturer": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "marketing_model": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "exact_sku_or_model_code": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "regional_variant": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "hardware_revision": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "firmware_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "os_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "os_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "os_build": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "baseband_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "modem_family": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "carrier_configuration_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "carrier_lock_state": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "unlocked",
+            "locked",
+            "not_applicable"
+          ]
+        },
+        "dual_sim_state": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "single_profile_active",
+            "multiple_profiles_active",
+            "not_applicable"
+          ]
+        },
+        "app": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "version": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "build_or_commit": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "package_id": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "signing_certificate_reference": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          },
+          "required": [
+            "name",
+            "version",
+            "build_or_commit",
+            "package_id",
+            "signing_certificate_reference"
+          ]
+        },
+        "vendor_spec_source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "manufacturer",
+        "marketing_model",
+        "exact_sku_or_model_code",
+        "regional_variant",
+        "hardware_revision",
+        "firmware_version",
+        "os_name",
+        "os_version",
+        "os_build",
+        "baseband_version",
+        "modem_family",
+        "carrier_configuration_version",
+        "carrier_lock_state",
+        "dual_sim_state",
+        "app",
+        "vendor_spec_source_refs"
+      ],
+      "description": "Identify the product and software precisely. Do not add IMEI, serial number, MAC address or other private device identifiers."
+    },
+    "sim_profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "profile_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "form_factor": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "physical_sim",
+            "esim",
+            "not_applicable"
+          ]
+        },
+        "issuer_or_operator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "issuance_event_or_generation": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "card_family": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "profile_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "provisioning_revision_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "profile_updated_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "application_types": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "SIM",
+              "USIM",
+              "ISIM",
+              "other"
+            ]
+          }
+        },
+        "carrier_privilege_check": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "matched",
+            "not_matched",
+            "not_applicable"
+          ]
+        },
+        "authorized_app_signing_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "sanitized_service_table_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "profile_ref",
+        "form_factor",
+        "issuer_or_operator",
+        "issuance_event_or_generation",
+        "card_family",
+        "profile_version",
+        "provisioning_revision_ref",
+        "profile_updated_at",
+        "application_types",
+        "carrier_privilege_check",
+        "authorized_app_signing_ref",
+        "sanitized_service_table_ref"
+      ],
+      "description": "Use a non-identifying profile/generation reference. Never put IMSI, ICCID, Ki/K, OP/OPc, ADM/PIN/PUK or eSIM activation codes in this record."
+    },
+    "access": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "telephony_path": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "dect",
+            "sip",
+            "cellular_native",
+            "analog",
+            "isdn",
+            "adapter_or_gateway",
+            "other"
+          ]
+        },
+        "data_bearer": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "ethernet",
+            "wifi",
+            "cellular",
+            "vpn_over_ip",
+            "other",
+            "not_applicable"
+          ]
+        },
+        "physical_interface": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "adapter_chain": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "extension_class": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "registration_account_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "telephony_path",
+        "data_bearer",
+        "physical_interface",
+        "adapter_chain",
+        "extension_class",
+        "registration_account_ref"
+      ],
+      "description": "Describe the complete access path. A handset connected through its own SIP base is a different path from direct subscription to event DECT."
+    },
+    "network": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "operator_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "deployment_version_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "role": {
+                "type": "string",
+                "minLength": 1
+              },
+              "product": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "version": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "configuration_ref": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "information_origin": {
+                "type": "string",
+                "enum": [
+                  "unknown",
+                  "operator_confirmed",
+                  "observed_in_authorized_test",
+                  "public_documentation",
+                  "unverified_report"
+                ]
+              }
+            },
+            "required": [
+              "role",
+              "product",
+              "version",
+              "configuration_ref",
+              "information_origin"
+            ]
+          }
+        },
+        "radio_networks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "rat": {
+                "type": "string",
+                "enum": [
+                  "unknown",
+                  "GSM",
+                  "UMTS",
+                  "LTE",
+                  "NR",
+                  "DECT",
+                  "other"
+                ]
+              },
+              "band": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "channel": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "duplex_mode": {
+                "type": "string",
+                "enum": [
+                  "unknown",
+                  "FDD",
+                  "TDD",
+                  "not_applicable"
+                ]
+              },
+              "mcc": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[0-9]{3}$"
+              },
+              "mnc": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[0-9]{2,3}$"
+              },
+              "cell_or_cluster_ref": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "information_origin": {
+                "type": "string",
+                "enum": [
+                  "unknown",
+                  "operator_confirmed",
+                  "observed_in_authorized_test",
+                  "public_documentation",
+                  "unverified_report"
+                ]
+              }
+            },
+            "required": [
+              "rat",
+              "band",
+              "channel",
+              "duplex_mode",
+              "mcc",
+              "mnc",
+              "cell_or_cluster_ref",
+              "information_origin"
+            ]
+          }
+        },
+        "configured_rats": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "GSM",
+              "UMTS",
+              "LTE",
+              "NR",
+              "DECT",
+              "other"
+            ]
+          }
+        },
+        "configured_bands": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "nr_mode": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "SA",
+            "NSA",
+            "SA_and_NSA",
+            "not_applicable"
+          ]
+        },
+        "network_selection": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "automatic",
+            "manual",
+            "not_applicable"
+          ]
+        },
+        "roaming_state": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "home",
+            "roaming",
+            "not_applicable"
+          ]
+        },
+        "apn_or_dnn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "packet_ip_type": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "IPv4",
+            "IPv6",
+            "IPv4v6",
+            "other",
+            "not_applicable"
+          ]
+        },
+        "slice_profile_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "ims_profile_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "volte_setting": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "enabled",
+            "disabled",
+            "not_supported",
+            "not_applicable"
+          ]
+        },
+        "vonr_setting": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "enabled",
+            "disabled",
+            "not_supported",
+            "not_applicable"
+          ]
+        },
+        "fallback_configuration_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "sip_registrar_profile_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "sip_proxy_profile_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "sip_transport": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "UDP",
+            "TCP",
+            "TLS",
+            "WS",
+            "WSS",
+            "other",
+            "not_applicable"
+          ]
+        },
+        "registration_interval_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "nat_keepalive_interval_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "dect_region_profile": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "dect_base_or_controller_profile_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "analog_or_isdn_line_profile_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "operator_ref",
+        "deployment_version_ref",
+        "components",
+        "radio_networks",
+        "configured_rats",
+        "configured_bands",
+        "nr_mode",
+        "network_selection",
+        "roaming_state",
+        "apn_or_dnn",
+        "packet_ip_type",
+        "slice_profile_ref",
+        "ims_profile_ref",
+        "volte_setting",
+        "vonr_setting",
+        "fallback_configuration_ref",
+        "sip_registrar_profile_ref",
+        "sip_proxy_profile_ref",
+        "sip_transport",
+        "registration_interval_seconds",
+        "nat_keepalive_interval_seconds",
+        "dect_region_profile",
+        "dect_base_or_controller_profile_ref",
+        "analog_or_isdn_line_profile_ref"
+      ]
+    },
+    "test_conditions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "configuration_snapshot_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "offered_voice_codecs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "negotiated_voice_codec": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "transcoding_state": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "present",
+            "absent",
+            "not_applicable"
+          ]
+        },
+        "packetization_ms": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "dtmf_method": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "in_band",
+            "rtp_events",
+            "sip_info",
+            "other",
+            "not_applicable"
+          ]
+        },
+        "signaling_security": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "media_security": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "dect_authentication_and_ciphering": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "cellular_authentication_and_ciphering": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "certificate_validation_state": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "enabled_and_validated",
+            "enabled_not_yet_validated",
+            "disabled",
+            "not_applicable"
+          ]
+        },
+        "security_condition_source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "idle_interval_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "call_duration_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "mobility_route_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "rssi_dbm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "rsrp_dbm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "rsrq_db": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "sinr_db": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "controlled_variables": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "changed_variables": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "other_conditions": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "configuration_snapshot_ref",
+        "offered_voice_codecs",
+        "negotiated_voice_codec",
+        "transcoding_state",
+        "packetization_ms",
+        "dtmf_method",
+        "signaling_security",
+        "media_security",
+        "dect_authentication_and_ciphering",
+        "cellular_authentication_and_ciphering",
+        "certificate_validation_state",
+        "security_condition_source_refs",
+        "idle_interval_seconds",
+        "call_duration_seconds",
+        "mobility_route_ref",
+        "rssi_dbm",
+        "rsrp_dbm",
+        "rsrq_db",
+        "sinr_db",
+        "controlled_variables",
+        "changed_variables",
+        "other_conditions"
+      ],
+      "description": "Record the actual conditions of the test. Security or codec support advertised by a vendor is not a measured negotiation result."
+    },
+    "feature_outcomes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "radio_discovery": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Discover the intended radio network"
+        },
+        "network_registration": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Register or attach to the intended network"
+        },
+        "extension_activation": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Bind or activate the intended event extension"
+        },
+        "outgoing_internal_call": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Place an internal call to a coordinated test endpoint"
+        },
+        "incoming_internal_call": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Receive an internal call from a coordinated test endpoint"
+        },
+        "outgoing_external_call": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Place an external call, only if enabled for this extension class and agreed for the test"
+        },
+        "incoming_external_call": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Receive an agreed external call"
+        },
+        "bidirectional_audio": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Confirm intelligible audio in both directions"
+        },
+        "dtmf_transmit": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Send digits to an agreed DTMF test endpoint"
+        },
+        "dtmf_receive": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Receive or interpret DTMF where the endpoint supports it"
+        },
+        "caller_identity_display": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Display the expected sanitized caller identity"
+        },
+        "call_hold_resume": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Hold and resume a call where supported"
+        },
+        "call_transfer": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Transfer a call where supported and agreed"
+        },
+        "wideband_audio": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Verify negotiated wideband audio, separately from ordinary audio"
+        },
+        "secure_signaling": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Verify the intended signaling security conditions"
+        },
+        "secure_media": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Verify the intended media security conditions"
+        },
+        "idle_incoming_reachability": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Remain reachable after an explicitly recorded idle interval"
+        },
+        "reboot_recovery": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Recover registration and incoming reachability after a controlled reboot"
+        },
+        "mobility_handover": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Maintain the intended service during an agreed mobility test"
+        },
+        "network_roaming_registration": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Register across an agreed network or coverage transition"
+        },
+        "dect_subscription": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Subscribe the handset to the intended DECT system"
+        },
+        "dect_intercell_handover": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Maintain a DECT call during an agreed cell transition"
+        },
+        "sip_registration": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Complete SIP registration using the intended account configuration"
+        },
+        "sip_nat_keepalive": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Maintain SIP reachability through the specified network/NAT conditions"
+        },
+        "cellular_sim_read": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Read the intended SIM or eSIM profile successfully"
+        },
+        "cellular_authentication": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Complete cellular subscriber authentication"
+        },
+        "cellular_data_session": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Establish the requested packet-data session"
+        },
+        "cellular_dns": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Resolve a coordinated test name over the intended data connection"
+        },
+        "cellular_packet_data": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Exchange data with a coordinated test endpoint"
+        },
+        "cellular_ims_registration": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Register with the intended IMS service"
+        },
+        "cellular_native_outgoing_voice": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Place a native cellular voice call"
+        },
+        "cellular_native_incoming_voice": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Receive a native cellular voice call"
+        },
+        "cellular_volte": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Verify that native voice is carried by the intended LTE/IMS service"
+        },
+        "cellular_vonr": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Verify that native voice is carried by the intended NR/IMS service"
+        },
+        "cellular_csfb": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Verify an agreed circuit-switched fallback scenario"
+        },
+        "cellular_eps_fallback": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Verify an agreed EPS fallback scenario"
+        },
+        "cellular_sms_mo": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Send an SMS to an agreed test endpoint"
+        },
+        "cellular_sms_mt": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Receive an SMS from an agreed test endpoint"
+        },
+        "interconnect_outgoing": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Call an agreed endpoint on another event telephony domain"
+        },
+        "interconnect_incoming": {
+          "$ref": "#/$defs/feature_result",
+          "description": "Receive a call from an agreed endpoint on another event telephony domain"
+        }
+      },
+      "required": [
+        "radio_discovery",
+        "network_registration",
+        "extension_activation",
+        "outgoing_internal_call",
+        "incoming_internal_call",
+        "outgoing_external_call",
+        "incoming_external_call",
+        "bidirectional_audio",
+        "dtmf_transmit",
+        "dtmf_receive",
+        "caller_identity_display",
+        "call_hold_resume",
+        "call_transfer",
+        "wideband_audio",
+        "secure_signaling",
+        "secure_media",
+        "idle_incoming_reachability",
+        "reboot_recovery",
+        "mobility_handover",
+        "network_roaming_registration",
+        "dect_subscription",
+        "dect_intercell_handover",
+        "sip_registration",
+        "sip_nat_keepalive",
+        "cellular_sim_read",
+        "cellular_authentication",
+        "cellular_data_session",
+        "cellular_dns",
+        "cellular_packet_data",
+        "cellular_ims_registration",
+        "cellular_native_outgoing_voice",
+        "cellular_native_incoming_voice",
+        "cellular_volte",
+        "cellular_vonr",
+        "cellular_csfb",
+        "cellular_eps_fallback",
+        "cellular_sms_mo",
+        "cellular_sms_mt",
+        "interconnect_outgoing",
+        "interconnect_incoming"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "pattern": "^ev-[A-Za-z0-9._-]+$"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "sanitized_log",
+              "packet_capture_summary",
+              "sanitized_photo",
+              "operator_confirmation",
+              "human_observation",
+              "test_note",
+              "vendor_documentation",
+              "public_documentation"
+            ]
+          },
+          "reference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-fA-F0-9]{64}$"
+          },
+          "captured_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sanitized_for_sharing": {
+            "type": "boolean",
+            "const": true
+          },
+          "raw_subscriber_secrets_excluded": {
+            "type": "boolean",
+            "const": true
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "evidence_id",
+          "kind",
+          "reference",
+          "sha256",
+          "captured_at",
+          "description",
+          "sanitized_for_sharing",
+          "raw_subscriber_secrets_excluded",
+          "source_refs"
+        ],
+        "description": "Reference a sanitized artifact or observation; do not embed raw captures, credentials, activation codes, private identifiers or unrelated traffic."
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "next_steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "recommendation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner_role": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "operator_coordination_needed": {
+            "type": "boolean"
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ev-[A-Za-z0-9._-]+$"
+            }
+          },
+          "status": {
+            "type": "string",
+            "const": "proposed"
+          }
+        },
+        "required": [
+          "recommendation",
+          "owner_role",
+          "operator_coordination_needed",
+          "evidence_refs",
+          "status"
+        ],
+        "description": "Recommendations are proposals, not authorization to change devices or event infrastructure."
+      }
+    },
+    "summary": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "known_limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "metadata",
+    "event",
+    "coordination",
+    "device",
+    "sim_profile",
+    "access",
+    "network",
+    "test_conditions",
+    "feature_outcomes",
+    "evidence",
+    "source_refs",
+    "next_steps",
+    "summary",
+    "known_limitations"
+  ],
+  "$defs": {
+    "feature_result": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "not_tested",
+            "passed",
+            "failed",
+            "partial",
+            "blocked",
+            "not_applicable",
+            "unknown"
+          ],
+          "default": "not_tested"
+        },
+        "observed_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "repetitions": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "expected_behavior": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "observed_behavior": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "reason_codes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "description": "Protocol or device reason codes only; exclude subscriber identifiers."
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^ev-[A-Za-z0-9._-]+$"
+          }
+        },
+        "condition_notes": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "qualification": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status",
+        "observed_at",
+        "repetitions",
+        "expected_behavior",
+        "observed_behavior",
+        "reason_codes",
+        "evidence_refs",
+        "condition_notes",
+        "qualification"
+      ],
+      "description": "One feature result. A pass applies only to its recorded device, deployment and conditions.",
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "passed",
+                  "failed",
+                  "partial"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "observed_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "repetitions": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "observed_behavior": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_refs": {
+                "type": "array",
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "blocked",
+                  "not_applicable"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "qualification": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "not_tested"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "observed_at": {
+                "type": "null"
+              },
+              "repetitions": {
+                "type": "null"
+              },
+              "observed_behavior": {
+                "type": "null"
+              },
+              "reason_codes": {
+                "maxItems": 0
+              },
+              "evidence_refs": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "metadata": {
+            "properties": {
+              "record_kind": {
+                "const": "template"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "metadata": {
+            "properties": {
+              "record_state": {
+                "const": "not_tested"
+              },
+              "test_started_at": {
+                "type": "null"
+              },
+              "test_ended_at": {
+                "type": "null"
+              }
+            }
+          },
+          "feature_outcomes": {
+            "properties": {
+              "radio_discovery": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "network_registration": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "extension_activation": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "outgoing_internal_call": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "incoming_internal_call": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "outgoing_external_call": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "incoming_external_call": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "bidirectional_audio": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "dtmf_transmit": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "dtmf_receive": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "caller_identity_display": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "call_hold_resume": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "call_transfer": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "wideband_audio": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "secure_signaling": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "secure_media": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "idle_incoming_reachability": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "reboot_recovery": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "mobility_handover": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "network_roaming_registration": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "dect_subscription": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "dect_intercell_handover": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "sip_registration": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "sip_nat_keepalive": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_sim_read": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_authentication": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_data_session": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_dns": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_packet_data": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_ims_registration": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_native_outgoing_voice": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_native_incoming_voice": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_volte": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_vonr": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_csfb": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_eps_fallback": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_sms_mo": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "cellular_sms_mt": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "interconnect_outgoing": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              },
+              "interconnect_incoming": {
+                "properties": {
+                  "status": {
+                    "const": "not_tested"
+                  }
+                }
+              }
+            }
+          },
+          "evidence": {
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metadata": {
+            "properties": {
+              "record_kind": {
+                "const": "test_record"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "metadata": {
+            "properties": {
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
